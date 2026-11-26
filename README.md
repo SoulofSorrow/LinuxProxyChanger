@@ -53,6 +53,13 @@ You can call up the console of the program with the following command
 ```bash
 screen -r LinuxProxyChanger
 ```
+
+## Documentation
+
+- [docs/README.md](docs/README.md): index of the technical documentation and change records in `docs/changes/`.
+- [AGENTS.md](AGENTS.md): rules and commands for AI coding agents.
+- Every change adds a record in `docs/changes/` and updates the affected docs.
+
 ## Contributing
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 
